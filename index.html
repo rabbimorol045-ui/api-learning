@@ -4,12 +4,42 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>JSON || APi</title>
+    <style>
+        #post-id{
+            max-width: 1160px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            grid-gap: 30px;
+
+
+        }
+        .sub-div{
+            border: 1px solid black;
+            padding: 10px;
+            border-radius: 10px;
+            box-shadow: 2px 1px 1px 2px;
+
+        }
+    </style>
 </head>
 <body>
     <h2>This is a api learner</h2>
-    <p>modhu modhu</p>
+    <div id="post-id">
+<div class="sub-div">
+    <h3>this is a heading</h3>
+    <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Sed, dolor architecto eaque consequatur, corporis numquam alias expedita at maxime, sunt magni omnis saepe earum eos molestias cupiditate ut provident dolores.</p>
 
+</div>
+
+    </div>
+    
     <button onclick="loadData()">Load Data</button>
+    <button onclick="loadPost()">load post</button>
+    <button onclick="loadPo()">load </button>
+    <button onclick="dataloading()"> loading </button>
     <script src=".//javascript/json.js"></script>
+    <script src=".//javascript/api-collectedData.js"></script>
+    <script src=".//javascript/post.js"></script>
 </body>
 </html>

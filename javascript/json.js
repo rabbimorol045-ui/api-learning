@@ -6,6 +6,7 @@ const loadData = () =>{
 .then((care) => care.json())
 .then((data) => console.log(data) )
 
+
 }
 
 
